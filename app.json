@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "FieldOps",
+    "slug": "fieldops",
+    "scheme": "fieldops",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "FieldOps uses your selected photos as evidence for a work order.",
+          "cameraPermission": "FieldOps uses the camera to scan equipment QR codes and add work-order photos.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "FieldOps uses the camera to scan equipment QR codes and add work-order photos.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fieldops.mobile"
+    },
+    "android": {
+      "package": "com.fieldops.mobile",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
